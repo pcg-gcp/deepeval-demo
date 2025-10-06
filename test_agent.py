@@ -1,11 +1,10 @@
-
 import pytest
 import vertexai
 from deepeval import assert_test
 from deepeval.dataset import EvaluationDataset, Golden
 from deepeval.metrics import AnswerRelevancyMetric, GEval
 from deepeval.models.base_model import DeepEvalBaseLLM
-from deepeval.test_case import LLMTestCase, LLMTestCaseParams, ToolCall
+from deepeval.test_case import LLMTestCase, LLMTestCaseParams
 from vertexai.generative_models import GenerativeModel
 
 from main import agent
